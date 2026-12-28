@@ -9,3 +9,9 @@
 每天 10:00 查收藏游戏日服/港服价格，盯 DLC 上新与打折。检查时间和自加游戏可在插件参数里改。
 
 [任天堂打折提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FNintendoSale.lpx)
+
+# 追番更新提醒
+
+填你追的番名，更新那天弹窗。番名和检查时间可在插件参数里改，默认每天 12:00。
+
+[追番更新提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FAnimeUpdate.lpx)
