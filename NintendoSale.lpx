@@ -1,0 +1,12 @@
+#!name=任天堂打折提醒
+#!desc=每天查收藏游戏价格，并盯日服收藏DLC上新与打折。检查时间和自加游戏可在插件参数里改
+#!author=阿勤配置
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4b/4d/5a/4b4d5acf-d4a2-7a46-d694-def2e56e3e57/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+#!version=2026-12-25
+
+[Argument]
+cronTime = input,"0 10 * * *",tag=检查时间,desc=格式：分 时 日 月 周。0 10 * * * 是每天10:00
+extraGames = input,"",tag=自加游戏(中文名),desc=直接填中文名，多款用英文分号分隔，如：塞尔达王国之泪;宝可梦朱。自动转日文查日服编号
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/loon-scripts/main/nintendo-sale.js", "${extraGames}") with enable=true, tag="任天堂打折提醒", timeout=60
