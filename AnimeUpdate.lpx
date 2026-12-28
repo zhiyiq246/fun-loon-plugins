@@ -1,0 +1,12 @@
+#!name=追番更新提醒
+#!desc=填你追的番名，更新那天弹窗。番名和检查时间可在插件参数里改
+#!author=阿勤配置
+#!icon=https://lain.bgm.tv/pic/crt/g/b5/b6/86246_crt_L0Zmt.jpg
+#!version=2026-12-25
+
+[Argument]
+cronTime = input,"0 12 * * *",tag=检查时间,desc=格式：分 时 日 月 周。0 12 * * * 是每天12:00
+animes = input,"",tag=番名,desc=多部用英文分号分隔，如：葬送的芙莉莲;间谍过家家
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/anime-update.js", "${animes}") with enable=true, tag="追番更新提醒", timeout=30
