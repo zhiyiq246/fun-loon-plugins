@@ -5,4 +5,4 @@
 #!version=2026-12-26
 
 [Script]
-cron "30 12 * * *" script-path=https://raw.githubusercontent.com/zhiyiq246/AI--loon/main/ai-free.js,tag=AIFree,timeout=30,enable=true
+cron "30 12 * * *" script-path=https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/ai-free.js,tag=AIFree,timeout=30,enable=true
