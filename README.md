@@ -21,3 +21,9 @@
 填游戏名，每天查国区价格，新打折才弹窗；另有每日好评推荐。游戏名和检查时间可在插件参数里改，默认每天 10:00 查打折、11:00 推荐。
 
 [Steam打折提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FSteamSale.lpx)
+
+# GitHub每日高星软件
+
+每天 11:00 推一款 GitHub 上 PC/iOS 的高星软件，不重复。推送时间可在插件参数里改。
+
+[GitHub每日高星软件](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FGitHubDaily.lpx)
