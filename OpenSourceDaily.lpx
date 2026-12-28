@@ -1,0 +1,11 @@
+#!name=每日开源折腾项目
+#!desc=每天推一款能自部署、能改着玩的开源项目，不重复
+#!author=阿勤配置
+#!icon=https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+#!version=2026-12-25
+
+[Argument]
+cronTime = input,"30 11 * * *",tag=推送时间,desc=格式：分 时 日 月 周。30 11 * * * 是每天11:30
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/opensource-daily.js") with enable=true, tag="每日开源折腾项目", timeout=30
