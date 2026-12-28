@@ -15,3 +15,9 @@
 填你追的番名，更新那天弹窗。番名和检查时间可在插件参数里改，默认每天 12:00。
 
 [追番更新提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FAnimeUpdate.lpx)
+
+# Steam打折提醒
+
+填游戏名，每天查国区价格，新打折才弹窗；另有每日好评推荐。游戏名和检查时间可在插件参数里改，默认每天 10:00 查打折、11:00 推荐。
+
+[Steam打折提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FSteamSale.lpx)
