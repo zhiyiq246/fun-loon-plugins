@@ -45,3 +45,9 @@
 每天 20:10 提醒各订阅已用和剩余流量，也可点立即查。订阅链接在插件参数里填，只存手机本地。
 
 [机场订阅流量提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FAirportFlow.lpx)
+
+# 每日天气
+
+每天 08:00 弹今日天气。城市可在插件参数里改（城市名/城市代码/经纬度），默认化州。
+
+[每日天气](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FDailyWeather.lpx)
