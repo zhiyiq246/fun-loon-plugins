@@ -1,0 +1,12 @@
+#!name=超级大作发售提醒
+#!desc=内置30款大作发售表，前7天和当天提醒；也可自填游戏名，自动查Steam发售日提醒。日期以发行商公布为准，可能延期
+#!author=阿勤配置
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/c5/4a/7ec54aa3-af88-c255-4e5e-7d056e0b91e4/PlayStation-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg
+#!version=2026-12-28
+
+[Argument]
+cronTime = input,"0 10 * * *",tag=检查时间,desc=格式：分 时 日 月 周。0 10 * * * 是每天10:00
+extraGames = input,"",tag=自加游戏,desc=填游戏名自动查发售日，多款用英文分号分隔，如：巫师4;王国之心4。查到日期会弹窗确认，前7天和当天再提醒
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/big-release.js", "${extraGames}") with enable=true, tag="超级大作发售提醒", timeout=60
