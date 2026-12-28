@@ -39,3 +39,9 @@
 内置 30 款大作发售表，发售前 7 天和当天提醒；也可自填游戏名自动查发售日。日期可能延期，以发行商公布为准。
 
 [超级大作发售提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FBigRelease.lpx)
+
+# 机场订阅流量提醒
+
+每天 20:10 提醒各订阅已用和剩余流量，也可点立即查。订阅链接在插件参数里填，只存手机本地。
+
+[机场订阅流量提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FAirportFlow.lpx)
