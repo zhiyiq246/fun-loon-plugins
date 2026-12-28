@@ -1,0 +1,11 @@
+#!name=GitHub每日高星软件
+#!desc=每天推一款 GitHub 上 PC/iOS 的高星软件，不重复
+#!author=阿勤配置
+#!icon=https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png
+#!version=2026-12-25
+
+[Argument]
+cronTime = input,"0 11 * * *",tag=推送时间,desc=格式：分 时 日 月 周。0 11 * * * 是每天11:00
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/github-daily.js") with enable=true, tag="GitHub每日高星软件", timeout=30
