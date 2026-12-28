@@ -1,0 +1,14 @@
+#!name=Steam打折提醒
+#!desc=每天查收藏游戏国区价格，新打折才弹窗。游戏名和检查时间可在插件参数里改
+#!author=阿勤配置
+#!icon=https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/33/1f/f3/331ff31b-ec3d-9215-a53d-406f451393ac/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg
+#!version=2026-12-25
+
+[Argument]
+cronTime = input,"0 10 * * *",tag=检查时间,desc=格式：分 时 日 月 周。0 10 * * * 是每天10:00
+pickTime = input,"0 11 * * *",tag=每日推荐时间,desc=格式：分 时 日 月 周。0 11 * * * 是每天11:00
+games = input,"",tag=游戏名(中文/英文),desc=多款用英文分号分隔，如：只狼;艾尔登法环;黑神话悟空
+
+[Script]
+cron ${cronTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/steam-sale.js", "${games}") with enable=true, tag="Steam打折提醒", timeout=30
+cron ${pickTime} then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/steam-daily.js") with enable=true, tag="Steam每日好评推荐", timeout=30
