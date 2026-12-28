@@ -33,3 +33,9 @@
 每天 11:30 推一款能自部署、能改着玩的开源项目，不重复。推送时间可在插件参数里改。
 
 [每日开源折腾项目](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FOpenSourceDaily.lpx)
+
+# 超级大作发售提醒
+
+内置 30 款大作发售表，发售前 7 天和当天提醒；也可自填游戏名自动查发售日。日期可能延期，以发行商公布为准。
+
+[超级大作发售提醒](https://www.nsloon.com/openloon/import?plugin=https%3A%2F%2Fraw.githubusercontent.com%2Fzhiyiq246%2Ffun-loon-plugins%2Fmain%2FBigRelease.lpx)
