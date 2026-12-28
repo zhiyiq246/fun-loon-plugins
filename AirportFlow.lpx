@@ -1,3 +1,4 @@
+#!icon=https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Airport.png
 #!name=机场订阅流量提醒
 #!desc=每天 20:10 提醒各订阅已用和剩余流量，也可点立即查。订阅链接只填手机本地，不要发给任何人
 #!author=阿勤配置
