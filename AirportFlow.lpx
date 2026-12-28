@@ -1,0 +1,12 @@
+#!name=机场订阅流量提醒
+#!desc=每天 20:10 提醒各订阅已用和剩余流量，也可点立即查。订阅链接只填手机本地，不要发给任何人
+#!author=阿勤配置
+#!version=2026-12-28
+
+[Argument]
+subs = input,"",tag=多订阅（一行一条 名字|链接）,desc=一行一条：名字|订阅链接，只填链接也行。只填手机本地，不要发给任何人
+subUrl = input,"",tag=旧单条订阅链接（不用改）,desc=以前填的机场订阅链接，保留兼容，不用动
+
+[Script]
+cron "10 20 * * *" script-path=https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/airport-flow.js,tag=机场订阅流量提醒,timeout=60,enable=true,argument=[{subs},{subUrl}]
+generic script-path=https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/airport-flow.js,tag=机场订阅流量立即查,timeout=60,enable=true,argument=[{subs},{subUrl}]
