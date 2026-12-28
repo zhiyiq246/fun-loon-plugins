@@ -1,0 +1,8 @@
+#!name=AI免费新模型提醒
+#!desc=外网AI有新的免费模型上架就推送
+#!author=阿勤配置
+#!icon=https://openrouter.ai/favicon.ico
+#!version=2026-12-26
+
+[Script]
+cron "30 12 * * *" script-path=https://raw.githubusercontent.com/zhiyiq246/loon-scripts/main/ai-free.js,tag=AIFree,timeout=30,enable=true
