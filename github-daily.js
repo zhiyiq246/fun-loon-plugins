@@ -21,7 +21,7 @@ $httpClient.get({url:url,headers:{"Accept":"application/vnd.github+json","User-A
     $persistentStore.write(JSON.stringify(seen), "github_daily_seen");
     var stars = pick.stargazers_count >= 1000 ? (pick.stargazers_count/1000).toFixed(1).replace(/\.0$/,"") + "k" : pick.stargazers_count;
     var desc = (pick.description || "").slice(0, 60);
-    $notification.post("⭐ 今日 GitHub 高星软件", pick.full_name + "  ★" + stars, desc);
+    $notification.post("⭐ 今日 GitHub 高星软件", pick.full_name + "  ★" + stars, desc + "（点开看）", {openUrl: pick.html_url});
   } catch(e) {}
   $done();
 });
