@@ -25,7 +25,7 @@ $httpClient.get("https://store.steampowered.com/search/results/?query&start=0&co
           seen.push(pick.id);
           $persistentStore.write(JSON.stringify(seen), "steam_daily_seen");
           var price = "¥" + (po.final/100).toFixed(2).replace(/\.00$/,"") + "  -" + po.discount_percent + "%";
-          $notification.post("🎮 今日打折好评游戏", pick.name, price);
+          $notification.post("🎮 今日打折好评游戏", pick.name, price + "（点开看）", {openUrl: "https://store.steampowered.com/app/" + pick.id + "/?cc=CN&l=schinese"});
           $done();
         } else tryPick();
       });
