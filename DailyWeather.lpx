@@ -1,5 +1,5 @@
 #!name=每日天气
-#!desc=每天早上8:00弹一次今日天气。城市可在插件参数里修改（城市名/城市代码/经纬度），默认化州。脚本在自己GitHub仓库 zhiyiq246/fun-loon-plugins，换手机装插件即可，关开VPN不丢。
+#!desc=每天早上8:00弹今日天气，晚上21:00弹明日天气并提醒保暖/带伞。城市可在插件参数里修改（城市名/城市代码/经纬度），默认化州。脚本在自己GitHub仓库 zhiyiq246/fun-loon-plugins，换手机装插件即可，关开VPN不丢。
 [Argument]
 cityName = input,"化州",type=string,tag=城市名,desc=通知标题显示的城市名，如化州
 cityCode = input,"101282003",type=string,tag=城市代码,desc=sojson天气城市代码，化州101282003
@@ -7,4 +7,6 @@ lat = input,21.66,type=number,tag=纬度,desc=Open-Meteo纬度，化州21.66
 lon = input,110.63,type=number,tag=经度,desc=Open-Meteo经度，化州110.63
 [Script]
 cron "0 8 * * *" then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/huazhou-weather.js", {${cityName}, ${cityCode}, ${lat}, ${lon}}) with tag="每日天气", timeout=30
+cron "0 21 * * *" then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/huazhou-weather.js", {${cityName}, ${cityCode}, ${lat}, ${lon}}) with tag="明日天气提醒", timeout=30
 generic then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/huazhou-weather.js", {${cityName}, ${cityCode}, ${lat}, ${lon}}) with tag="测试：每日天气", timeout=30
+generic then script("https://raw.githubusercontent.com/zhiyiq246/fun-loon-plugins/main/huazhou-weather.js", {${cityName}, ${cityCode}, ${lat}, ${lon}}) with tag="测试：明日天气提醒", timeout=30
